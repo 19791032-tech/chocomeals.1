@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chocomeals | Botanas Mexicanas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="container">
+
+        <div class="logo">
+            <h1>Chocomeals</h1>
+            <span>Botanas Mexicanas</span>
+        </div>
+
+        <nav class="nav">
+
+            <ul>
+
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#pedido">Pedido</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <h2>
+                Bienvenido a
+                <span class="highlight">Chocomeals</span>
+            </h2>
+
+            <p class="hero-text">
+
+                Disfruta los mejores churros preparados con chile,
+                limón, chamoy y mucho sabor.
+
+            </p>
+
+            <p class="hero-subtitle">
+
+                Una botana diferente para cualquier ocasión.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#productos" class="btn btn-primary">
+
+                    Ver Menú
+
+                </a>
+
+                <a href="#pedido" class="btn btn-secondary">
+
+                    Haz tu pedido
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="https://res.cloudinary.com/v8kelh2l/image/upload/c_crop,g_north_west,h_210,w_210/l_churrs_jujk4v/c_scale,fl_relative,h_1.35,w_1.00/fl_layer_apply,fl_no_overflow,g_center,x_-3,y_-5/pexels-dina-nasyrova-2006209-3825318_lpvkii.jpg">
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="nosotros" class="sobre-mi">
+
+    <div class="container">
+
+        <h2 class="section-title">
+
+            ¿Quiénes Somos?
+
+        </h2>
+
+        <div class="sobre-mi-grid">
+
+            <div class="sobre-mi-card">
+
+                <div class="icon">🌮</div>
+
+                <h3>Nuestra Historia</h3>
+
+                <p>
+
+                    Chocomeals nació para ofrecer los mejores
+                    churros preparados con ingredientes frescos
+                    y de excelente calidad.
+
+                </p>
+
+            </div>
+
+            <div class="sobre-mi-card">
+
+                <div class="icon">⭐</div>
+
+                <h3>Misión</h3>
+
+                <p>
+
+                    Brindar un excelente servicio y un sabor
+                    único para cada cliente.
+
+                </p>
+
+            </div>
+
+            <div class="sobre-mi-card">
+
+                <div class="icon">🚀</div>
+
+                <h3>Visión</h3>
+
+                <p>
+
+                    Convertirnos en el emprendimiento favorito
+                    de la comunidad.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================
+     PRODUCTOS
+========================= -->
+
+<section id="productos" class="proyectos">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Nuestro Menú
+        </h2>
+
+        <div class="proyectos-grid">
+
+            <!-- Producto 1 -->
+            <div class="proyecto-card">
+
+                <div class="proyecto-imagen">🌶️</div>
+
+                <h3>Churro Clásico</h3>
+
+                <p>
+                    Chile, limón y sal.
+                </p>
+
+                <h2>$1.00</h2>
+
+                <input
+                    type="number"
+                    id="cantidad1"
+                    value="1"
+                    min="1">
+
+                <br><br>
+
+                <button
+                    class="btn btn-primary"
+                    onclick="agregarCarrito('Churro Clásico',1,document.getElementById('cantidad1').value)">
+
+                    Agregar al carrito
+
+                </button>
+
+            </div>
+
+            <!-- Producto 2 -->
+
+            <div class="proyecto-card">
+
+                <div class="proyecto-imagen">🔥</div>
+
+                <h3>Churro Especial</h3>
+
+                <p>
+                    Chile, limón y chamoy.
+                </p>
+
+                <h2>$1.50</h2>
+
+                <input
+                    type="number"
+                    id="cantidad2"
+                    value="1"
+                    min="1">
+
+                <br><br>
+
+                <button
+                    class="btn btn-primary"
+                    onclick="agregarCarrito('Churro Especial',1.5,document.getElementById('cantidad2').value)">
+
+                    Agregar al carrito
+
+                </button>
+
+            </div>
+
+            <!-- Producto 3 -->
+
+            <div class="proyecto-card">
+
+                <div class="proyecto-imagen">🧀</div>
+
+                <h3>Churro Supremo</h3>
+
+                <p>
+                    Chile, limón, chamoy y queso.
+                </p>
+
+                <h2>$2.00</h2>
+
+                <input
+                    type="number"
+                    id="cantidad3"
+                    value="1"
+                    min="1">
+
+                <br><br>
+
+                <button
+                    class="btn btn-primary"
+                    onclick="agregarCarrito('Churro Supremo',2,document.getElementById('cantidad3').value)">
+
+                    Agregar al carrito
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <br><br><br>
+
+        <div class="proyecto-card">
+
+            <div style="padding:30px;">
+
+                <h2>
+                    🛒 Carrito de compras
+                </h2>
+
+                <hr><br>
+
+                <div id="carrito">
+
+                    <p>
+                        No hay productos agregados.
+                    </p>
+
+                </div>
+
+                <br>
+
+                <h2 id="total">
+                    Total: $0.00
+                </h2>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!--==================================
+        HACER PEDIDO
+===================================-->
+
+<section id="pedido" class="contacto">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Realiza tu pedido
+        </h2>
+
+        <div class="contacto-grid">
+
+            <div class="contacto-info">
+
+                <h3>
+                    ¡Gracias por comprar en Chocomeals!
+                </h3>
+
+                <p>
+
+                    Completa tus datos y presiona
+                    <strong>Enviar Pedido</strong>.
+
+                    El pedido llegará directamente
+                    a nuestro WhatsApp.
+
+                </p>
+
+                <br>
+
+                <div class="contacto-item">
+
+                    <span class="contacto-icon">
+                        📱
+                    </span>
+
+                    <span>
+                        WhatsApp: +503 7913-0617
+                    </span>
+
+                </div>
+
+                <div class="contacto-item">
+
+                    <span class="contacto-icon">
+                        📍
+                    </span>
+
+                    <span>
+
+                        Osicala, Morazán
+
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="contacto-form">
+
+                <div class="form-group">
+
+                    <label>
+
+                        Nombre
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        placeholder="Escribe tu nombre">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>
+
+                        Teléfono
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="telefono"
+                        placeholder="7777-7777">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>
+
+                        Dirección
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="direccion"
+                        placeholder="Dirección de entrega">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>
+
+                        Observaciones
+
+                    </label>
+
+                    <textarea
+                        id="observacion"
+                        rows="5"
+                        placeholder="Ejemplo: sin mucho chile..."></textarea>
+
+                </div>
+
+                <button
+                    class="btn btn-primary"
+                    onclick="enviarPedido()">
+
+                    📲 Enviar Pedido
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="container">
+
+        <p>
+
+            © 2026 Chocomeals
+
+        </p>
+
+        <p>
+
+            Todos los derechos reservados.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
